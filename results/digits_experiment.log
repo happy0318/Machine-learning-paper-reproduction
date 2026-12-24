@@ -1,0 +1,36 @@
+  "class_coverage": 10,
+  "mean_classifier_conf": 0.7290186882019043,
+  "low_nfe_mmd2": {
+    "2": 0.0633747469400987,
+    "4": 0.03818698367103934,
+    "8": 0.02869583945721388,
+    "16": 0.02577031380496919
+  },
+  "pixel_mean_err": 0.19179846346378326,
+  "dataset": "sklearn_digits_8x8",
+  "method": "fm_vp",
+  "steps": 4000,
+  "batch": 128,
+  "seed": 2026,
+  "train_seconds": 749.0,
+  "final_loss": 0.2767523990571499,
+  "params": 102113
+}
+  "class_coverage": 10,
+  "mean_classifier_conf": 0.7928740382194519,
+  "low_nfe_mmd2": {
+    "2": 0.06269604444969445,
+    "4": 0.015620893216691911,
+    "8": 0.008240350987762213,
+    "16": 0.006364281638525426
+  },
+  "pixel_mean_err": 0.024321770295500755,
+  "dataset": "sklearn_digits_8x8",
+  "method": "fm_ot",
+  "steps": 4000,
+  "batch": 128,
+  "seed": 2026,
+  "train_seconds": 605.1,
+  "final_loss": 0.46219233781099317,
+  "params": 102113
+}

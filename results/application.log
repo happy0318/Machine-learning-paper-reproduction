@@ -1,0 +1,2 @@
+[application fm_ot_app] {'mmd2_to_target': 0.002198389172554016, 'sw1_to_target': 0.029253747314214706, 'nfe_adaptive': 49, 'train_seconds': 42.4, 'final_loss': 0.8187156319618225}
+[application otr_cfm_app] {'mmd2_to_target': 0.0024246096611022947, 'sw1_to_target': 0.0328567810356617, 'nfe_adaptive': 25, 'train_seconds': 208.9, 'final_loss': 0.009898810647428036}

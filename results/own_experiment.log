@@ -1,0 +1,158 @@
+  step 500/4000  loss=1.25680  OT-cost=7.257  elapsed=9.6s
+  step 1000/4000  loss=1.24382  OT-cost=7.390  elapsed=19.5s
+  step 1500/4000  loss=1.24869  OT-cost=7.200  elapsed=29.3s
+  step 2000/4000  loss=1.20817  OT-cost=6.889  elapsed=38.8s
+  step 2500/4000  loss=1.19478  OT-cost=6.824  elapsed=46.5s
+  step 3000/4000  loss=1.19140  OT-cost=7.090  elapsed=55.3s
+  step 3500/4000  loss=1.18893  OT-cost=7.461  elapsed=64.6s
+  step 4000/4000  loss=1.18922  OT-cost=6.840  elapsed=74.3s
+[fm_vp s=2026] MMD2=0.01375 SW1=0.2850 NFE=25 straight=0.885 (74.3s)
+  step 500/4000  loss=1.26711  OT-cost=7.702  elapsed=11.9s
+  step 1000/4000  loss=1.22827  OT-cost=7.389  elapsed=23.0s
+  step 1500/4000  loss=1.21397  OT-cost=7.217  elapsed=34.4s
+  step 2000/4000  loss=1.19989  OT-cost=6.681  elapsed=44.8s
+  step 2500/4000  loss=1.19050  OT-cost=7.272  elapsed=55.2s
+  step 3000/4000  loss=1.18357  OT-cost=7.135  elapsed=65.1s
+  step 3500/4000  loss=1.19823  OT-cost=6.624  elapsed=75.0s
+  step 4000/4000  loss=1.21243  OT-cost=7.332  elapsed=85.0s
+[fm_vp s=2027] MMD2=0.01342 SW1=0.2863 NFE=25 straight=0.883 (85.0s)
+  step 500/4000  loss=1.25119  OT-cost=7.124  elapsed=9.9s
+  step 1000/4000  loss=1.23537  OT-cost=6.954  elapsed=19.9s
+  step 1500/4000  loss=1.21814  OT-cost=7.288  elapsed=30.1s
+  step 2000/4000  loss=1.22723  OT-cost=7.229  elapsed=41.1s
+  step 2500/4000  loss=1.20658  OT-cost=7.758  elapsed=51.8s
+  step 3000/4000  loss=1.20134  OT-cost=7.184  elapsed=62.7s
+  step 3500/4000  loss=1.17719  OT-cost=7.273  elapsed=73.8s
+  step 4000/4000  loss=1.18325  OT-cost=6.581  elapsed=84.5s
+[fm_vp s=2028] MMD2=0.01169 SW1=0.2562 NFE=25 straight=0.905 (84.5s)
+  step 500/4000  loss=2.46852  OT-cost=7.257  elapsed=10.6s
+  step 1000/4000  loss=2.43024  OT-cost=7.390  elapsed=21.2s
+  step 1500/4000  loss=2.38064  OT-cost=7.200  elapsed=31.7s
+  step 2000/4000  loss=2.36855  OT-cost=6.889  elapsed=40.7s
+  step 2500/4000  loss=2.38841  OT-cost=6.824  elapsed=50.0s
+  step 3000/4000  loss=2.36218  OT-cost=7.090  elapsed=59.4s
+  step 3500/4000  loss=2.34594  OT-cost=7.461  elapsed=67.6s
+  step 4000/4000  loss=2.34328  OT-cost=6.840  elapsed=77.2s
+[fm_ot s=2026] MMD2=0.00406 SW1=0.0789 NFE=31 straight=0.585 (77.2s)
+  step 500/4000  loss=2.43370  OT-cost=7.702  elapsed=9.0s
+  step 1000/4000  loss=2.41992  OT-cost=7.389  elapsed=19.0s
+  step 1500/4000  loss=2.36399  OT-cost=7.217  elapsed=28.2s
+  step 2000/4000  loss=2.33748  OT-cost=6.681  elapsed=37.9s
+  step 2500/4000  loss=2.35712  OT-cost=7.272  elapsed=47.2s
+  step 3000/4000  loss=2.33244  OT-cost=7.135  elapsed=57.6s
+  step 3500/4000  loss=2.34576  OT-cost=6.624  elapsed=68.0s
+  step 4000/4000  loss=2.36260  OT-cost=7.332  elapsed=78.5s
+[fm_ot s=2027] MMD2=0.00410 SW1=0.0951 NFE=31 straight=0.572 (78.5s)
+  step 500/4000  loss=2.46168  OT-cost=7.124  elapsed=4.7s
+  step 1000/4000  loss=2.41597  OT-cost=6.954  elapsed=7.7s
+  step 1500/4000  loss=2.38705  OT-cost=7.288  elapsed=16.0s
+  step 2000/4000  loss=2.38287  OT-cost=7.229  elapsed=25.8s
+  step 2500/4000  loss=2.35824  OT-cost=7.758  elapsed=34.6s
+  step 3000/4000  loss=2.36273  OT-cost=7.184  elapsed=43.4s
+  step 3500/4000  loss=2.34182  OT-cost=7.273  elapsed=52.6s
+  step 4000/4000  loss=2.36775  OT-cost=6.581  elapsed=61.7s
+[fm_ot s=2028] MMD2=0.00446 SW1=0.0866 NFE=31 straight=0.582 (61.7s)
+  step 500/4000  loss=0.12527  OT-cost=1.218  elapsed=19.3s
+  step 1000/4000  loss=0.10920  OT-cost=1.521  elapsed=39.6s
+  step 1500/4000  loss=0.09571  OT-cost=1.079  elapsed=72.9s
+  step 2000/4000  loss=0.08893  OT-cost=1.085  elapsed=104.2s
+  step 2500/4000  loss=0.08475  OT-cost=1.296  elapsed=126.0s
+  step 3000/4000  loss=0.08237  OT-cost=1.235  elapsed=146.4s
+  step 3500/4000  loss=0.07964  OT-cost=1.221  elapsed=167.8s
+  step 4000/4000  loss=0.07858  OT-cost=1.054  elapsed=192.5s
+[ot_cfm s=2026] MMD2=0.00413 SW1=0.0811 NFE=25 straight=0.993 (192.5s)
+  step 500/4000  loss=0.12326  OT-cost=1.479  elapsed=32.7s
+  step 1000/4000  loss=0.10427  OT-cost=1.263  elapsed=60.1s
+  step 1500/4000  loss=0.09071  OT-cost=1.160  elapsed=79.7s
+  step 2000/4000  loss=0.08781  OT-cost=1.153  elapsed=97.4s
+  step 2500/4000  loss=0.08135  OT-cost=1.285  elapsed=116.1s
+  step 3000/4000  loss=0.07967  OT-cost=1.260  elapsed=143.2s
+  step 3500/4000  loss=0.07912  OT-cost=1.033  elapsed=176.6s
+  step 4000/4000  loss=0.07943  OT-cost=1.528  elapsed=200.7s
+[ot_cfm s=2027] MMD2=0.00412 SW1=0.0949 NFE=25 straight=0.993 (200.7s)
+  step 500/4000  loss=0.12041  OT-cost=1.429  elapsed=39.5s
+  step 1000/4000  loss=0.10851  OT-cost=1.372  elapsed=64.3s
+  step 1500/4000  loss=0.09719  OT-cost=1.388  elapsed=88.3s
+  step 2000/4000  loss=0.09092  OT-cost=1.307  elapsed=110.1s
+  step 2500/4000  loss=0.08476  OT-cost=1.520  elapsed=139.1s
+  step 3000/4000  loss=0.08096  OT-cost=1.439  elapsed=198.4s
+  step 3500/4000  loss=0.07965  OT-cost=1.377  elapsed=243.1s
+  step 4000/4000  loss=0.07872  OT-cost=1.060  elapsed=272.7s
+[ot_cfm s=2028] MMD2=0.00421 SW1=0.0792 NFE=25 straight=0.990 (272.7s)
+  step 500/4000  loss=2.55219  OT-cost=7.257  elapsed=14.7s
+  step 1000/4000  loss=2.48599  OT-cost=7.390  elapsed=26.0s
+  step 1500/4000  loss=2.42926  OT-cost=7.200  elapsed=38.9s
+  step 2000/4000  loss=2.42195  OT-cost=6.889  elapsed=46.9s
+  step 2500/4000  loss=2.43994  OT-cost=6.824  elapsed=54.8s
+  step 3000/4000  loss=2.41419  OT-cost=7.090  elapsed=63.3s
+  step 3500/4000  loss=2.39946  OT-cost=7.461  elapsed=71.6s
+  step 4000/4000  loss=2.39384  OT-cost=6.840  elapsed=82.5s
+[adaptive_only s=2026] MMD2=0.00402 SW1=0.0789 NFE=31 straight=0.585 (82.5s)
+  step 500/4000  loss=2.49340  OT-cost=7.702  elapsed=15.2s
+  step 1000/4000  loss=2.46931  OT-cost=7.389  elapsed=34.6s
+  step 1500/4000  loss=2.41013  OT-cost=7.217  elapsed=52.5s
+  step 2000/4000  loss=2.38726  OT-cost=6.681  elapsed=79.1s
+  step 2500/4000  loss=2.40681  OT-cost=7.272  elapsed=130.1s
+  step 3000/4000  loss=2.38437  OT-cost=7.135  elapsed=157.0s
+  step 3500/4000  loss=2.39692  OT-cost=6.624  elapsed=174.0s
+  step 4000/4000  loss=2.41564  OT-cost=7.332  elapsed=193.3s
+[adaptive_only s=2027] MMD2=0.00396 SW1=0.0908 NFE=31 straight=0.571 (193.3s)
+  step 500/4000  loss=2.55606  OT-cost=7.124  elapsed=14.4s
+  step 1000/4000  loss=2.47032  OT-cost=6.954  elapsed=27.5s
+  step 1500/4000  loss=2.43812  OT-cost=7.288  elapsed=43.5s
+  step 2000/4000  loss=2.43091  OT-cost=7.229  elapsed=56.5s
+  step 2500/4000  loss=2.40600  OT-cost=7.758  elapsed=70.5s
+  step 3000/4000  loss=2.41412  OT-cost=7.184  elapsed=83.0s
+  step 3500/4000  loss=2.39190  OT-cost=7.273  elapsed=96.1s
+  step 4000/4000  loss=2.41916  OT-cost=6.581  elapsed=108.6s
+[adaptive_only s=2028] MMD2=0.00426 SW1=0.0822 NFE=31 straight=0.577 (108.6s)
+  step 500/4000  loss=0.12249  OT-cost=1.218  elapsed=24.4s
+  step 1000/4000  loss=0.10681  OT-cost=1.521  elapsed=44.3s
+  step 1500/4000  loss=0.09287  OT-cost=1.079  elapsed=65.7s
+  step 2000/4000  loss=0.08580  OT-cost=1.085  elapsed=88.9s
+  step 2500/4000  loss=0.08111  OT-cost=1.296  elapsed=111.9s
+  step 3000/4000  loss=0.07834  OT-cost=1.235  elapsed=146.3s
+  step 3500/4000  loss=0.07602  OT-cost=1.221  elapsed=182.9s
+  step 4000/4000  loss=0.07491  OT-cost=1.054  elapsed=204.6s
+[otr_cfm s=2026] MMD2=0.00379 SW1=0.0779 NFE=25 straight=0.995 (204.6s)
+  step 500/4000  loss=0.12113  OT-cost=1.479  elapsed=21.1s
+  step 1000/4000  loss=0.10353  OT-cost=1.263  elapsed=42.2s
+  step 1500/4000  loss=0.08949  OT-cost=1.160  elapsed=63.4s
+  step 2000/4000  loss=0.08589  OT-cost=1.153  elapsed=86.0s
+  step 2500/4000  loss=0.07940  OT-cost=1.285  elapsed=107.8s
+  step 3000/4000  loss=0.07709  OT-cost=1.260  elapsed=131.1s
+  step 3500/4000  loss=0.07639  OT-cost=1.033  elapsed=153.1s
+  step 4000/4000  loss=0.07666  OT-cost=1.528  elapsed=176.3s
+[otr_cfm s=2027] MMD2=0.00398 SW1=0.0943 NFE=25 straight=0.993 (176.3s)
+  step 500/4000  loss=0.11753  OT-cost=1.429  elapsed=22.5s
+  step 1000/4000  loss=0.10511  OT-cost=1.372  elapsed=44.3s
+  step 1500/4000  loss=0.09489  OT-cost=1.388  elapsed=66.5s
+  step 2000/4000  loss=0.08902  OT-cost=1.307  elapsed=88.4s
+  step 2500/4000  loss=0.08270  OT-cost=1.520  elapsed=112.2s
+  step 3000/4000  loss=0.07883  OT-cost=1.439  elapsed=134.2s
+  step 3500/4000  loss=0.07667  OT-cost=1.377  elapsed=154.0s
+  step 4000/4000  loss=0.07618  OT-cost=1.060  elapsed=175.2s
+[otr_cfm s=2028] MMD2=0.00403 SW1=0.0757 NFE=25 straight=0.990 (175.2s)
+  step 500/4000  loss=0.24583  OT-cost=7.206  elapsed=42.3s
+  step 1000/4000  loss=0.23153  OT-cost=7.041  elapsed=80.3s
+  step 1500/4000  loss=0.22238  OT-cost=6.535  elapsed=122.6s
+  step 2000/4000  loss=0.21349  OT-cost=6.591  elapsed=161.9s
+  step 2500/4000  loss=0.20988  OT-cost=6.872  elapsed=207.0s
+  step 3000/4000  loss=0.20677  OT-cost=7.271  elapsed=248.0s
+  step 3500/4000  loss=0.20637  OT-cost=7.111  elapsed=284.7s
+  step 4000/4000  loss=0.20133  OT-cost=7.685  elapsed=320.6s
+[otr_cfm_entropic s=2026] MMD2=0.00577 SW1=0.1187 NFE=25 straight=0.981 (320.6s)
+
+=== SUMMARY ===
+fm_vp            MMD2=0.01295±0.00090 SW1=0.2759 NFE=25.0 straight=0.891
+fm_ot            MMD2=0.00421±0.00018 SW1=0.0869 NFE=31.0 straight=0.580
+ot_cfm           MMD2=0.00415±0.00004 SW1=0.0851 NFE=25.0 straight=0.992
+adaptive_only    MMD2=0.00408±0.00013 SW1=0.0840 NFE=31.0 straight=0.578
+otr_cfm          MMD2=0.00393±0.00010 SW1=0.0826 NFE=25.0 straight=0.992
+{
+  "otr_cfm_vs_fm_ot_mmd2_reduction_pct": 6.493810812981917,
+  "fm_ot_mmd2": 0.004207643121480941,
+  "otr_cfm_mmd2": 0.003934406737486522,
+  "fm_ot_nfe": 31.0,
+  "otr_cfm_nfe": 25.0
+}
